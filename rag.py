@@ -23,7 +23,7 @@ def chunk_text(text, chunk_size=200, overlap=50):
     while i < len(words):
         chunk = " ".join(words[i:i + chunk_size])
         chunks.append(chunk)
-        i += chunk_size - overlap  # step back so chunks share context at boundaries
+        i += chunk_size - overlap  
     return chunks
 
 
